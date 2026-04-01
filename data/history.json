@@ -1,0 +1,79 @@
+[
+  {
+    "history_id": "d2a37067-7bef-4493-bba7-83f427905437",
+    "user_id": "959d474b-469d-4e0a-ba13-e3affd418258",
+    "plan_id": "6f53b353-edc4-4bb1-90ee-f2b5199f331e",
+    "budget": 4000,
+    "goal": 85000,
+    "risk": "high",
+    "timeframe": "1 year",
+    "market_type": "crypto",
+    "created_at": "2026-03-07T10:34:03.171Z"
+  },
+  {
+    "history_id": "030761e0-7826-4365-90df-a36d72c0dbf1",
+    "user_id": "959d474b-469d-4e0a-ba13-e3affd418258",
+    "plan_id": "effae16c-682d-4320-ad89-594cac7f27d1",
+    "budget": 2000,
+    "goal": 20000,
+    "risk": "low",
+    "timeframe": "5 years",
+    "market_type": "forex",
+    "created_at": "2026-03-07T10:41:03.712Z"
+  },
+  {
+    "history_id": "43e75dd1-2b32-46b0-96c8-f271c80927e4",
+    "user_id": "d7c9af4c-458c-4ddc-ad89-68ba0b08e63e",
+    "plan_id": "0d172b54-bbdb-4c7f-a62f-2f7ecc5010db",
+    "budget": 1000,
+    "goal": 10000,
+    "risk": "low",
+    "timeframe": "3 years",
+    "market_type": "crypto",
+    "created_at": "2026-03-07T11:17:38.912Z"
+  },
+  {
+    "history_id": "0960311c-3001-4964-95e3-4bbfc07dbe4a",
+    "user_id": "ddd57fa7-0248-4e60-b41d-d0ba7e97651e",
+    "plan_id": "359d6ef9-f532-4c7f-ad13-d36aa4017d1b",
+    "budget": 25000,
+    "goal": 100000,
+    "risk": "medium",
+    "timeframe": "1 year",
+    "market_type": "both",
+    "created_at": "2026-03-07T14:10:59.985Z"
+  },
+  {
+    "history_id": "6f474869-680f-49e1-8b05-786642a5bd5c",
+    "user_id": "53cf949d-1e2e-4015-bff9-bb208db0456d",
+    "plan_id": "81d397f9-ff94-47ce-839f-42ba703e5390",
+    "budget": 4000,
+    "goal": 35000,
+    "risk": "low",
+    "timeframe": "3 years",
+    "market_type": "crypto",
+    "created_at": "2026-03-07T14:57:59.914Z"
+  },
+  {
+    "history_id": "c74d8656-c80a-474a-a3c9-bac7b2bf73f9",
+    "user_id": "53cf949d-1e2e-4015-bff9-bb208db0456d",
+    "plan_id": "146f4062-3dd6-4784-bfd3-c3b13945b352",
+    "budget": 9000,
+    "goal": 110000,
+    "risk": "high",
+    "timeframe": "1 year",
+    "market_type": "both",
+    "created_at": "2026-03-07T15:01:10.145Z"
+  },
+  {
+    "history_id": "a476c10b-299c-4779-8392-aaeb58e4d696",
+    "user_id": "2c4118c8-2392-4d8a-a79b-aeb0b1a9cd2e",
+    "plan_id": "d27bba51-0fa0-4c33-9419-71e6fde93f18",
+    "budget": 25000,
+    "goal": 100000,
+    "risk": "medium",
+    "timeframe": "1 year",
+    "market_type": "both",
+    "created_at": "2026-04-01T15:19:31.214Z"
+  }
+]
